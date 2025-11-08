@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <link rel="stylesheet" href="logins.css">
+  <script src="login.js"></script>
+</head>
+<body>
+    <h1>Login Page</h1>
+
+    <div class="d1">
+      <form name="myform" method="post">
+
+       <label>User Name</label>
+       <br>
+       <input type="text" name="uname" class="inputtext" placeholder="Username">
+       <br><br>
+       <label>Password</label>
+       <br>
+       <input type="password" name="pass" class="inputtext" placeholder="Password">
+       <br><br>
+       <input type="button" name="log" id="logbutton" value="login">
+       <input type="button" name="register" id="logbutton" value="register">
+
+      </form>
+    </div>
+
+</body>
+
+</html>
+
+<script>
+function myfunction()
+{
+    var un=document.forms["myform"]["uname"].value;
+    var pw=document.forms["myform"]["pass"].value;
+
+    if(un=="mayur" && pw=="1234")
+    {
+        alert("Login Successful");
+        window.location.href="insta.html";
+    }
+    else
+    {
+        alert("Invaild Credentials");
+    }
+}
+</script>

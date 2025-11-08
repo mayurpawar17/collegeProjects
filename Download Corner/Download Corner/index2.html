@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Download Corner</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+<header>
+	<nav>
+		<div class="logo">
+			<img src="dc2.png" alt="Download Corner Logo">
+			Download<span>Corner</span>
+		</div>
+		<div class="menu">
+			<a href="#">Home</a>
+			<a href="./apps_download/popularapps.html">Popular Apps</a>
+			<a href="./apps_download/game/game.html">Games</a>
+			<a href="./apps_download/education/education.html">Education</a>
+			<a href="./login.html">Login</a>
+		</div>
+	</nav>
+
+	<section class="h-text">
+		<h1 data-aos="zoom-in-down" data-aos-delay="80">Download popular applications from the DC site.</h1>
+		<div class="search-box">
+			<input type="text" name="search" placeholder="Search here..." aria-label="Search">
+			<button type="submit">Search <i class="fa fa-search"></i></button>
+		</div>
+	</section>
+</header>
+
+<section class="filter-gallery">
+	<div class="portfolio-menu">
+		<ul>
+			<li class="active" data-filter="*">All</li>
+			<li data-filter=".popular">Popular</li>
+			<li data-filter=".game">Games</li>
+			<li data-filter=".education">Education</li>
+		</ul>
+	</div>
+	<div class="portfolio-item">
+		<div class="item popular" data-aos="flip-left" data-aos-delay="100">
+			<a href="./apps_download/insta.html"><img src="insta.png" width="100" height="100" alt="Instagram"></a>
+			<h3>Instagram</h3>
+		</div>
+		<div class="item popular" data-aos="flip-left" data-aos-delay="200">
+			<a href="./apps_download/fb.html"><img src="fb.png" width="100" height="100" alt="Facebook"></a>
+			<h3>Facebook</h3>
+		</div>
+		<div class="item popular" data-aos="flip-left" data-aos-delay="300">
+			<a href="./apps_download/wp.html"><img src="wp.png" width="100" height="100" alt="WhatsApp"></a>
+			<h3>WhatsApp</h3>
+		</div>
+		<div class="item popular" data-aos="zoom-in" data-aos-delay="100">
+			<a href="#"><img src="snap.png" width="110" height="100" alt="SnapChat"></a>
+			<h3>SnapChat</h3>
+		</div>
+		<!-- Continue adding more items as above -->
+	</div>
+</section>
+
+<!--- Site Info Section --->
+<section class="members">
+	<div class="member-info" data-aos="zoom-in-up" data-aos-delay="100">
+		<h1>Site <span>Informations</span></h1>
+	</div>
+	<div class="member-card" data-aos="zoom-in-down" data-aos-delay="300">
+		<img src="dc2.png" alt="Download Corner">
+		<p>Download Corner is a noteworthy site that offers numerous apps and games. It recommends games and apps that are popular in your local area.</p>
+		<h2>* Download Corner</h2>
+	</div>
+	<div class="m-images" data-aos="zoom-in" data-aos-delay="300">
+		<img src="ac1.png" alt="App Image 1">
+		<img src="ac2.png" alt="App Image 2">
+		<img src="ac3.png" alt="App Image 3">
+		<!-- Add more images as necessary -->
+	</div>
+</section>
+
+<!-- Footer -->
+<footer>
+	<div class="newsletter" data-aos="fade-up" data-aos-delay="200">
+		<h2>Subscribe For Notifications on New Apps</h2>
+		<div class="n-text" data-aos="fade-up-right" data-aos-delay="200">
+			<label>
+				<input type="email" name="email" placeholder="Enter your email" aria-label="Email">
+				<button type="submit">Subscribe</button>
+			</label>
+		</div>
+	</div>
+
+	<div class="f-contact" data-aos="zoom-in-up" data-aos-delay="200">
+		<h1>Information</h1>
+		<p>Download Corner (DC) is a website for downloading Android apps.</p>
+		<div class="social-media-icons">
+			<img src="s1.png" alt="Social Media 1" width="50" height="50">
+			<img src="s2.png" alt="Social Media 2" width="50" height="50">
+			<img src="s3.png" alt="Social Media 3" width="50" height="50">
+			<img src="s4.png" alt="Social Media 4" width="50" height="50">
+		</div>
+	</div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+<script>
+	$('.portfolio-item').isotope({
+		itemSelector: '.item',
+		layoutMode: 'fitRows'
+	});
+
+	$('.portfolio-menu ul li').click(function() {
+		$('.portfolio-menu ul li').removeClass('active');
+		$(this).addClass('active');
+
+		var selector = $(this).attr('data-filter');
+		$('.portfolio-item').isotope({
+			filter: selector
+		});
+		return false;
+	});
+</script>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+	AOS.init();
+</script>
+</body>
+</html>
